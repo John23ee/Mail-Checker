@@ -52,7 +52,7 @@ if uploaded:
 
     st.subheader("Header investigation")
     for finding in headers:
-        st.write(("⚠️ " if finding["severity"] == "warning" else "ℹ️ ") + finding["finding"])
+        st.write(("Alarm " if finding["severity"] == "warning" else "ℹ️ ") + finding["finding"])
 
     st.subheader("URL analysis")
     if urls:
