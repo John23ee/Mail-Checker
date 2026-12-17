@@ -7,7 +7,7 @@ from analyzer.header_analyzer import analyze_headers
 from analyzer.url_analyzer import analyze_urls
 from analyzer.verdict_engine import generate_verdict
 
-st.set_page_config(page_title="Mail Checker", page_icon="✉️", layout="wide")
+st.set_page_config(page_title="Mail Checker", layout="wide")
 st.title("Mail Checker")
 st.caption("Email Authentication & Phishing Investigation Tool")
 
@@ -52,7 +52,7 @@ if uploaded:
 
     st.subheader("Header investigation")
     for finding in headers:
-        st.write(("Alarm " if finding["severity"] == "warning" else "ℹ️ ") + finding["finding"])
+        st.write(("Alarm " if finding["severity"] == "warning" else ") + finding["finding"])
 
     st.subheader("URL analysis")
     if urls:
