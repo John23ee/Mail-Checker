@@ -8,7 +8,7 @@ from analyzer.url_analyzer import analyze_urls
 from analyzer.verdict_engine import generate_verdict
 
 st.set_page_config(page_title="Mail Checker", page_icon="✉️", layout="wide")
-st.title("✉️ Mail Checker")
+st.title("Mail Checker")
 st.caption("Email Authentication & Phishing Investigation Tool")
 
 st.info(
