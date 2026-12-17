@@ -1,0 +1,13 @@
+From: IT Support <helpdesk@example.org>
+Reply-To: account-review@unrelated.example
+Return-Path: <bounce@unrelated.example>
+To: analyst@example.net
+Subject: Sample sender mismatch for Mail Checker testing
+Date: Tue, 15 Dec 2026 10:00:00 +0000
+Message-ID: <sample-002@unrelated.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+This is a synthetic test message. It is not a real phishing email.
+It contains a From and Reply-To mismatch so the header analyzer can be tested.
+See https://example.org/account-review for a placeholder URL.

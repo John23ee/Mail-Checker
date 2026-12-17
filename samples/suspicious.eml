@@ -1,0 +1,10 @@
+From: Notifications <notify@example.net>
+To: analyst@example.net
+Subject: Sample URL heuristic test
+Date: Tue, 15 Dec 2026 11:00:00 +0000
+Message-ID: <sample-003@example.net>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+This synthetic message tests URL heuristics only.
+Example shortened link: http://bit.ly/example

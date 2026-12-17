@@ -1,0 +1,15 @@
+From: Security Team <security@example.com>
+To: analyst@example.net
+Subject: Monthly security awareness reminder
+Date: Tue, 15 Dec 2026 09:00:00 +0000
+Message-ID: <awareness-001@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello,
+
+This is a sample message for testing the Mail Checker project.
+Please visit https://www.example.com/security to read general security guidance.
+
+Regards,
+Security Team

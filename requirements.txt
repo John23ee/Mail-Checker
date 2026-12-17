@@ -1,0 +1,5 @@
+streamlit>=1.32
+dnspython>=2.6
+dkimpy>=1.1.5
+pyspf>=2.0.14
+pytest>=8.0
