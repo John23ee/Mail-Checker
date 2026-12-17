@@ -116,6 +116,3 @@ pytest
 
 I developed Mail Checker to practice email security investigation and understand how email authentication protocols help reduce sender spoofing. It is also a practical way to apply Python to common SOC analysis tasks.
 
-## Disclaimer
-
-This project is intended for education and authorized defensive security investigations. Use email samples that you own or have permission to analyze.
